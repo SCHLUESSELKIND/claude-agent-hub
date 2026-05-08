@@ -1,0 +1,14 @@
+{
+  "primary": {
+    "label": "Primary Server (demo)",
+    "ip": "127.0.0.1",
+    "ssh": "user@example.com",
+    "key": "~/.ssh/id_ed25519",
+    "services": [
+      { "name": "agent-hub", "port": 4242 }
+    ],
+    "paths": {
+      "app": "/opt/agent-hub/"
+    }
+  }
+}
